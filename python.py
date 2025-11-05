@@ -1,7 +1,7 @@
 import requests
 from flask import Flask, request
 import threading
-import time
+import time 
 
 app = Flask(__name__)
 second_part = None
@@ -19,8 +19,11 @@ def run_flask():
     app.run(port=5000)
 
 if __name__ == "__main__":
-    threading.Thread(target=run_flask, daemon=True).start()
 
+    """
+    threading bilan ishlangan sababi 2 qismni kutib olish uchun sleep berilgan 1 sekund Flask server build bo'lishi uchun 
+    """
+    threading.Thread(target=run_flask, daemon=True).start()
     time.sleep(1)
 
     post_url = "https://test.icorp.uz/interview.php"
