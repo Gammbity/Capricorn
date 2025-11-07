@@ -20,9 +20,11 @@ def run_flask():
 
 if __name__ == "__main__":
 
+
     """
     threading bilan ishlangan sababi 2 qismni kutib olish uchun sleep berilgan 1 sekund Flask server build bo'lishi uchun 
     """
+
     threading.Thread(target=run_flask, daemon=True).start()
     time.sleep(1)
 
